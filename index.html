@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DXA Kurs 2027 | The Fundamentals of Osteoporosis</title>
+    <style>
+        :root {
+            --teal-primary: #185a64;
+            --teal-dark: #11424a;
+            --navy-brand: #0c2442;
+            --sunset-gold: #0ea5e9;
+            --sunset-gold-hover: #0284c7;
+            --bg-light: #f4f7f8;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --white: #ffffff;
+            --border: #dce5e7;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        .top-bar {
+            background-color: var(--white);
+            padding: 12px 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        .top-bar-inner {
+            max-width: 980px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .top-partners {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--navy-brand);
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+        }
+        .top-partners span {
+            margin: 0 6px;
+            display: inline-block;
+        }
+        .lang-switch {
+            display: flex;
+            gap: 6px;
+            background: #eef6f7;
+            padding: 4px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+        .lang-btn {
+            border: none;
+            background: transparent;
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--teal-primary);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-btn.active {
+            background-color: var(--teal-primary);
+            color: var(--white);
+        }
+        header {
+            background: linear-gradient(155deg, var(--navy-brand) 0%, var(--teal-primary) 65%, #236c77 100%);
+            color: var(--white);
+            padding: 65px 20px 85px;
+        }
+        .hero-grid {
+            max-width: 980px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.14);
+            color: #e0f2fe;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+        }
+        header h1 {
+            font-size: 3.1rem;
+            line-height: 1.1;
+            letter-spacing: -0.5px;
+            margin-bottom: 14px;
+            font-weight: 800;
+        }
+        header p.subtitle {
+            font-size: 1.25rem;
+            color: #e2f1f3;
+            font-weight: 400;
+            margin-bottom: 28px;
+            border-left: 4px solid var(--sunset-gold);
+            padding-left: 16px;
+        }
+        .meta-info {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 32px;
+            font-size: 1.05rem;
+        }
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #f8fafc;
+        }
+        .cta-group {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.02rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+        .btn-primary {
+            background-color: var(--sunset-gold);
+            color: var(--white);
+        }
+        .btn-primary:hover {
+            background-color: var(--sunset-gold-hover);
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--teal-primary);
+        }
+        .btn-secondary:hover {
+            background-color: #f0fdfa;
+            transform: translateY(-2px);
+        }
+        .poster-wrapper {
+            text-align: center;
+        }
+        .poster-wrapper img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+            border: 3px solid rgba(255, 255, 255, 0.2);
+        }
+        .container {
+            max-width: 920px;
+            margin: -35px auto 0;
+            padding: 0 20px 50px;
+            position: relative;
+            z-index: 10;
+        }
+        section {
+            background: var(--white);
+            padding: 36px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(12, 36, 66, 0.06);
+            margin-bottom: 26px;
+            border: 1px solid var(--border);
+        }
+        h2 {
+            font-size: 1.45rem;
+            margin-bottom: 18px;
+            color: var(--teal-primary);
+            border-bottom: 2px solid #edf2f4;
+            padding-bottom: 12px;
+        }
+        p {
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            font-size: 1.02rem;
+        }
+        .fee-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 28px;
+            background: linear-gradient(135deg, #f0f7f8 0%, #e4eff1 100%);
+            border: 1px solid #c5dce0;
+            border-left: 5px solid var(--sunset-gold);
+            padding: 28px;
+            border-radius: 10px;
+        }
+        .fee-price-box {
+            text-align: center;
+            min-width: 155px;
+            background: var(--white);
+            padding: 18px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(12, 36, 66, 0.06);
+            flex-shrink: 0;
+        }
+        .fee-label {
+            display: block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--text-muted);
+            letter-spacing: 0.6px;
+            margin-bottom: 4px;
+        }
+        .fee-amount {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: var(--navy-brand);
+            line-height: 1.1;
+        }
+        .fee-note {
+            display: block;
+            font-size: 0.78rem;
+            color: var(--teal-primary);
+            font-weight: 600;
+            margin-top: 6px;
+        }
+        .fee-details p {
+            margin-bottom: 12px;
+            color: var(--text-dark);
+            font-size: 1rem;
+        }
+        .fee-details p:last-child {
+            margin-bottom: 0;
+        }
+        .fee-details strong {
+            color: var(--teal-primary);
+        }
+        .fee-highlight {
+            background-color: rgba(255, 255, 255, 0.75);
+            padding: 12px 15px;
+            border-radius: 6px;
+            border: 1px solid #d1e3e6;
+        }
+        .day-card {
+            display: flex;
+            align-items: flex-start;
+            padding: 18px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .day-card:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .day-badge {
+            min-width: 175px;
+            font-weight: 700;
+            color: var(--teal-primary);
+            font-size: 0.95rem;
+            background: #eef6f7;
+            padding: 6px 12px;
+            border-radius: 6px;
+            margin-right: 20px;
+            text-align: center;
+        }
+        .day-content h3 {
+            font-size: 1.1rem;
+            color: var(--navy-brand);
+            margin-bottom: 4px;
+        }
+        .day-content p {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        .pdf-download-box {
+            margin-top: 24px;
+            padding-top: 20px;
+            border-top: 1px dashed #cbd5e1;
+            text-align: center;
+        }
+        .btn-pdf {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--teal-primary);
+            color: var(--white);
+            padding: 13px 26px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.98rem;
+            transition: background-color 0.2s ease;
+        }
+        .btn-pdf:hover {
+            background-color: var(--teal-dark);
+        }
+
+        .location-box {
+            background-color: #f4f8f9;
+            border-left: 4px solid var(--teal-primary);
+            padding: 22px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 15px;
+        }
+        .location-box p {
+            margin-bottom: 8px;
+            color: var(--text-dark);
+        }
+        .location-box a.email-link {
+            color: var(--teal-primary);
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .location-box a.email-link:hover {
+            text-decoration: underline;
+        }
+        .map-link {
+            display: inline-block;
+            margin-top: 8px;
+            color: var(--sunset-gold);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+        .map-link:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 20px 20px 45px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .top-bar-inner { justify-content: center; text-align: center; }
+            .hero-grid { grid-template-columns: 1fr; text-align: center; }
+            header p.subtitle { border-left: none; padding-left: 0; }
+            .meta-info { align-items: center; }
+            .cta-group { justify-content: center; }
+            .poster-wrapper { margin-top: 15px; }
+            .poster-wrapper img { max-width: 260px; }
+            header h1 { font-size: 2.3rem; }
+            .fee-card { flex-direction: column; }
+            .fee-price-box { width: 100%; }
+            .day-card { flex-direction: column; }
+            .day-badge { margin-bottom: 8px; }
+            section { padding: 26px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <div class="top-partners">
+                
+		<span>ASTAS</span> | 
+		<span>IOF</span> | 
+                <span>ESCEO</span> | 
+                
+                <span data-i18n="ntp_short">Naučno-tehnološki park Novi Sad</span>
+            </div>
+            <div class="lang-switch">
+                <button type="button" class="lang-btn active" id="btn-sr" onclick="setLanguage('sr')">SR</button>
+                <button type="button" class="lang-btn" id="btn-en" onclick="setLanguage('en')">EN</button>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="hero-grid">
+            <div>
+                <span class="badge" data-i18n="badge">Save the Date &bull; Međunarodni kurs</span>
+                <h1 data-i18n="title">DXA KURS 2027</h1>
+                <p class="subtitle">The Fundamentals of Osteoporosis: Enhancing Clinical Excellence Course</p>
+                
+                <div class="meta-info">
+                    <div class="meta-item">&#128197; <strong data-i18n="date">26. &ndash; 28. 02. 2027.</strong></div>
+                    <div class="meta-item">&#128205; <strong data-i18n="location_hero">Naučno-tehnološki park, Novi Sad</strong></div>
+                </div>
+
+                <div class="cta-group">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScMmpN7XhemiEYJ8dptwqf-ZBwhL_5GiSH97wc3zSkfM6BrMw/viewform?usp=dialog" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_register">Prijava za učešće</a>
+                    <a href="mailto:astas.ns@gmail.com" class="btn btn-secondary" data-i18n="btn_inquiry">Pošaljite upit</a>
+                </div>
+            </div>
+
+            <div class="poster-wrapper">
+                <img src="plakat.jpg" alt="DXA Kurs 2027" onerror="this.style.display='none'">
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section>
+            <h2 data-i18n="about_heading">O kursu i organizatorima</h2>
+            <p data-i18n="about_p1"><strong>DXA Kurs 2027 (The Fundamentals of Osteoporosis: Enhancing Clinical Excellence Course)</strong> je stručni edukativni skup namenjen lekarima i zdravstvenim profesionalcima koji žele da unaprede svoje znanje u dijagnostici, interpretaciji DXA nalaza i savremenom lečenju osteoporoze.</p>
+            <p data-i18n="about_p2">Kurs se realizuje u organizaciji udruženja ASTAS iz Novog Sada uz podršku renomiranih međunarodnih stručnih organizacija (<strong>IOF, ESCEO</strong>) u modernom ambijentu Naučno-tehnološkog parka u Novom Sadu. Detaljna agenda i spisak predavača biće uskoro objavljeni.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n="fee_heading">Kotizacija i sertifikacija</h2>
+            <div class="fee-card">
+                <div class="fee-price-box">
+                    <span class="fee-label" data-i18n="fee_label">Kotizacija</span>
+                    <span class="fee-amount">360&euro;</span>
+                    <span class="fee-note" data-i18n="fee_note">+ IOF sertifikat</span>
+                </div>
+                <div class="fee-details">
+                    <p data-i18n="fee_p1">Cena kotizacije za učešće na skupu iznosi <strong>360&euro;</strong> i u tu cenu je uključeno i <strong>polaganje za međunarodni IOF sertifikat</strong> nakon odslušanog kursa.</p>
+                    <p class="fee-highlight" data-i18n="fee_p2"><strong>Napomena o plaćanju:</strong> Sva plaćanja se vrše u dinarskoj protivvrednosti prema srednjem kursu NBS.</p>
+                    <p data-i18n="fee_p3"><strong>Kotizacija podrazumeva:</strong> prisustvo stručnom programu, kongresni materijal, ručak dobrodošlice 26.02. i ručak 27.02.2027. godine, svečanu večeru 26.02.2027., kao i kafe pauze prema programu.</p>
+                    <p data-i18n="fee_p4"><strong>Sertifikacija:</strong> Polaganje za sertifikat se vrši online na IOF platformi kojoj možete pristupiti i nekoliko meseci nakon odslušanog kursa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="schedule_heading">Okvirni raspored kursa</h2>
+            
+            <div class="day-card">
+                <div class="day-badge" data-i18n="day1_badge">Petak, 26. 02. 2027.</div>
+                <div class="day-content">
+                    <h3 data-i18n="day1_title">Otvaranje kursa i osnove denzitometrije (DXA)</h3>
+                    <p data-i18n="day1_desc">Registracija učesnika, uvodna predavanja, tehnički principi DXA merenja i kontrola kvaliteta. (Satnica u pripremi)</p>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <div class="day-badge" data-i18n="day2_badge">Subota, 27. 02. 2027.</div>
+                <div class="day-content">
+                    <h3 data-i18n="day2_title">Klinička interpretacija i terapijski pristup</h3>
+                    <p data-i18n="day2_desc">Analiza nalaza, procena rizika od preloma, sekundarna osteoporoza i prikaz kliničkih slučajeva. (Satnica u pripremi)</p>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <div class="day-badge" data-i18n="day3_badge">Nedelja, 28. 02. 2027.</div>
+                <div class="day-content">
+                    <h3 data-i18n="day3_title">Specifične teme, diskusija i zatvaranje skupa</h3>
+                    <p data-i18n="day3_desc">Napredne kliničke smernice, završna diskusija i zatvaranje skupa. (Satnica u pripremi)</p>
+                </div>
+            </div>
+            <div class="pdf-download-box">
+                <a href="preliminarni-program.pdf" download="DXA-Kurs-2027-Preliminarni-program.pdf" target="_blank" rel="noopener" class="btn-pdf" data-i18n="btn_pdf">&#128196; Preuzmi preliminarni program (PDF)</a>
+            </div>
+
+        </section>
+
+        <section>
+            <h2 data-i18n="contact_heading">Lokacija i informacije</h2>
+            <p data-i18n="contact_intro">Za sve dodatne informacije u vezi sa prijavom, kotizacijama i programom kursa, stojimo vam na raspolaganju putem zvanične mejl adrese ili telefona organizatora.</p>
+            
+            <div class="location-box">
+                <p data-i18n="venue_line"><strong>Mesto održavanja:</strong> Naučno-tehnološki park Novi Sad (Fruškogorska 1, Novi Sad)</p>
+                <p><strong data-i18n="email_label">Kontakt e-mail:</strong> <a href="mailto:astas.ns@gmail.com" class="email-link">astas.ns@gmail.com</a></p>
+                <p><strong data-i18n="phone_label">Kontakt telefon:</strong> <a href="tel:+381694269570" class="email-link">+381 69 426 9570</a></p>
+                <a href="https://google.com" target="_blank" rel="noopener" class="map-link" data-i18n="map_link">Otvori lokaciju na Google mapama &rarr;</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p data-i18n="footer_text">&copy; 2027 DXA Kurs &bull; ASTAS Novi Sad. Sva prava zadržana.</p>
+    </footer>
+    <script>
+        const translations = {
+            sr: {
+                
+                btn_pdf: "\uD83D\uDCC4 Preuzmi preliminarni program (PDF)",
+		ntp_short: "Naučno-tehnološki park Novi Sad",
+                badge: "Save the Date \u2022 Međunarodni kurs",
+                title: "DXA KURS 2027",
+                date: "26. \u2013 28. 02. 2027.",
+                location_hero: "Naučno-tehnološki park, Novi Sad",
+                btn_register: "Prijava za učešće",
+                btn_inquiry: "Pošaljite upit",
+                about_heading: "O kursu i organizatorima",
+                about_p1: "<strong>DXA Kurs 2027 (The Fundamentals of Osteoporosis: Enhancing Clinical Excellence Course)</strong> je stručni edukativni skup namenjen lekarima i zdravstvenim profesionalcima koji žele da unaprede svoje znanje u dijagnostici, interpretaciji DXA nalaza i savremenom lečenju osteoporoze.",
+                about_p2: "Kurs se realizuje u organizaciji udruženja ASTAS iz Novog Sada uz podršku renomiranih međunarodnih stručnih organizacija (<strong>IOF, ESCEO</strong>) u modernom ambijentu Naučno-tehnološkog parka u Novom Sadu. Detaljna agenda i spisak predavača biće uskoro objavljeni.",
+                fee_heading: "Kotizacija i sertifikacija",
+                fee_label: "Kotizacija",
+                fee_note: "+ IOF sertifikat",
+                fee_p1: "Cena kotizacije za učešće na skupu iznosi <strong>360\u20AC</strong> i u tu cenu je uključeno i <strong>polaganje za međunarodni IOF sertifikat</strong> nakon odslušanog kursa.",
+                fee_p2: "<strong>Napomena o plaćanju:</strong> Sva plaćanja se vrše u dinarskoj protivvrednosti prema srednjem kursu NBS.",
+                fee_p3: "<strong>Kotizacija podrazumeva:</strong> prisustvo stručnom programu, kongresni materijal, ručak dobrodošlice 26.02. i ručak 27.02.2027. godine, svečanu večeru 26.02.2027., kao i kafe pauze prema programu.",
+                fee_p4: "<strong>Sertifikacija:</strong> Polaganje za sertifikat se vrši online na IOF platformi kojoj možete pristupiti i nekoliko meseci nakon odslušanog kursa.",
+                schedule_heading: "Okvirni raspored kursa",
+                day1_badge: "Petak, 26. 02. 2027.",
+                day1_title: "Otvaranje kursa i osnove denzitometrije (DXA)",
+                day1_desc: "Registracija učesnika, uvodna predavanja, tehnički principi DXA merenja i kontrola kvaliteta. (Satnica u pripremi)",
+                day2_badge: "Subota, 27. 02. 2027.",
+                day2_title: "Klinička interpretacija i terapijski pristup",
+                day2_desc: "Analiza nalaza, procena rizika od preloma, sekundarna osteoporoza i prikaz kliničkih slučajeva. (Satnica u pripremi)",
+                day3_badge: "Nedelja, 28. 02. 2027.",
+                day3_title: "Specifične teme, diskusija i zatvaranje skupa",
+                day3_desc: "Napredne kliničke smernice, završna diskusija i zatvaranje skupa. (Satnica u pripremi)",
+                contact_heading: "Lokacija i informacije",
+                contact_intro: "Za sve dodatne informacije u vezi sa prijavom, kotizacijama i programom kursa, stojimo vam na raspolaganju putem zvanične mejl adrese ili telefona organizatora.",
+                venue_line: "<strong>Mesto održavanja:</strong> Naučno-tehnološki park Novi Sad (Fruškogorska 1, Novi Sad)",
+                email_label: "Kontakt e-mail:",
+                phone_label: "Kontakt telefon:",
+                map_link: "Otvori lokaciju na Google mapama \u2192",
+                footer_text: "\u00A9 2027 DXA Kurs \u2022 ASTAS Novi Sad. Sva prava zadržana."
+            },
+            en: {
+                btn_pdf: "\uD83D\uDCC4 Download Preliminary Program (PDF)",
+                ntp_short: "Science and Technology Park Novi Sad",
+                badge: "Save the Date \u2022 International Course",
+                title: "DXA COURSE 2027",
+                date: "February 26 \u2013 28, 2027",
+                location_hero: "Science and Technology Park, Novi Sad",
+                btn_register: "Register Now",
+                btn_inquiry: "Send Inquiry",
+                about_heading: "About the Course & Organizers",
+                about_p1: "<strong>DXA Course 2027 (The Fundamentals of Osteoporosis: Enhancing Clinical Excellence Course)</strong> is an intensive educational program designed for physicians and healthcare professionals aiming to advance their expertise in osteoporosis diagnostics, DXA interpretation, and modern clinical management.",
+                about_p2: "The course is organized by ASTAS society from Novi Sad with the support of leading international societies (<strong>IOF, ESCEO</strong>) at the modern Science and Technology Park in Novi Sad, Serbia. The detailed scientific program and faculty list will be announced soon.",
+                fee_heading: "Registration Fee & Certification",
+                fee_label: "Registration Fee",
+                fee_note: "+ IOF Certificate",
+                fee_p1: "The registration fee for the course is <strong>360\u20AC</strong>, which includes the <strong>international IOF certification exam</strong> upon completion of the course.",
+                fee_p2: "<strong>Payment Note:</strong> All payments for domestic participants are processed in RSD equivalent according to the middle exchange rate of the National Bank of Serbia (NBS).",
+                fee_p3: "<strong>The fee includes:</strong> access to all scientific sessions, congress materials, welcome lunch on February 26 and lunch on February 27, 2027, gala dinner on February 26, 2027, as well as coffee breaks according to the program.",
+                fee_p4: "<strong>Certification:</strong> The certification exam is taken online via the official IOF platform, which remains accessible to participants for several months after the course.",
+                schedule_heading: "Preliminary Program Outline",
+                day1_badge: "Friday, Feb 26, 2027",
+                day1_title: "Course Opening & Fundamentals of Densitometry (DXA)",
+                day1_desc: "Participant registration, opening lectures, technical principles of DXA scanning, and quality control. (Timetable coming soon)",
+                day2_badge: "Saturday, Feb 27, 2027",
+                day2_title: "Clinical Interpretation & Therapeutic Approach",
+                day2_desc: "Scan analysis, fracture risk assessment, secondary osteoporosis, and interactive clinical case discussions. (Timetable coming soon)",
+                day3_badge: "Sunday, Feb 28, 2027",
+                day3_title: "Advanced Topics, Discussion & Closing",
+                day3_desc: "Advanced clinical guidelines, final panel discussion, and closing remarks. (Timetable coming soon)",
+                contact_heading: "Venue & Contact Information",
+                contact_intro: "For any additional information regarding registration, fees, or the scientific program, please feel free to contact the organizers via email or phone.",
+                venue_line: "<strong>Venue:</strong> Science and Technology Park Novi Sad (Fruškogorska 1, 21000 Novi Sad, Serbia)",
+                email_label: "Contact e-mail:",
+                phone_label: "Contact phone:",
+                map_link: "Open location in Google Maps \u2192",
+                footer_text: "\u00A9 2027 DXA Course \u2022 ASTAS Novi Sad. All rights reserved."
+            }
+        };
+
+        function setLanguage(lang) {
+            document.documentElement.lang = lang;
+            document.getElementById('btn-sr').classList.toggle('active', lang === 'sr');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
