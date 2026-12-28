@@ -396,7 +396,7 @@
 
                 <div class="cta-group">
                     <a href="https://docs.google.com/forms/d/e/1FAIpQLScMmpN7XhemiEYJ8dptwqf-ZBwhL_5GiSH97wc3zSkfM6BrMw/viewform?usp=dialog" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_register">Prijava za učešće</a>
-                    <a href="mailto:astas.ns@gmail.com" class="btn btn-secondary" data-i18n="btn_inquiry">Pošaljite upit</a>
+                    <a href="#kontakt" class="btn btn-secondary" data-i18n="btn_inquiry">Pošaljite upit</a>
                 </div>
             </div>
 
@@ -463,15 +463,20 @@
 
         </section>
 
-        <section>
+         <section id="kontakt">
             <h2 data-i18n="contact_heading">Lokacija i informacije</h2>
             <p data-i18n="contact_intro">Za sve dodatne informacije u vezi sa prijavom, kotizacijama i programom kursa, stojimo vam na raspolaganju putem zvanične mejl adrese ili telefona organizatora.</p>
             
             <div class="location-box">
                 <p data-i18n="venue_line"><strong>Mesto održavanja:</strong> Naučno-tehnološki park Novi Sad (Fruškogorska 1, Novi Sad)</p>
-                <p><strong data-i18n="email_label">Kontakt e-mail:</strong> <a href="mailto:astas.ns@gmail.com" class="email-link">astas.ns@gmail.com</a></p>
+                <p>
+                    <strong data-i18n="email_label">Kontakt e-mail:</strong> 
+                    <a href="mailto:astas.ns@gmail.com" class="email-link">astas.ns@gmail.com</a>
+                    <button type="button" onclick="copyEmail()" id="copy-btn" style="margin-left: 10px; padding: 4px 10px; font-size: 0.82rem; font-weight: 700; color: #185a64; background: #ffffff; border: 1px solid #185a64; border-radius: 5px; cursor: pointer;" data-i18n="btn_copy">Kopiraj mejl</button>
+                </p>
                 <p><strong data-i18n="phone_label">Kontakt telefon:</strong> <a href="tel:+381694269570" class="email-link">+381 69 426 9570</a></p>
-                <a href="https://google.com" target="_blank" rel="noopener" class="map-link" data-i18n="map_link">Otvori lokaciju na Google mapama &rarr;</a>
+                <a href="https://www.google.com/maps/place/Science+and+Technology+Park+Novi+Sad/@45.2449288,19.8451406,17z/data=!4m14!1m7!3m6!1s0x475b10127ce968e3:0x424c561c50393414!2sScience+and+Technology+Park+Novi+Sad!8m2!3d45.2449251!4d19.8477155!16s%2Fg%2F11gbpkhtx5!3m5!1s0x475b10127ce968e3:0x424c561c50393414!8m2!3d45.2449251!4d19.8477155!16s%2Fg%2F11gbpkhtx5?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="map-link" data-i18n="map_link">Otvori lokaciju na Google mapama &rarr;</a>
+
             </div>
         </section>
 
@@ -480,10 +485,12 @@
     <footer>
         <p data-i18n="footer_text">&copy; 2027 DXA Kurs &bull; ASTAS Novi Sad. Sva prava zadržana.</p>
     </footer>
+
+
     <script>
         const translations = {
             sr: {
-                
+                btn_copy: "Kopiraj mejl",
                 btn_pdf: "\uD83D\uDCC4 Preuzmi preliminarni program (PDF)",
 		ntp_short: "Naučno-tehnološki park Novi Sad",
                 badge: "Save the Date \u2022 Međunarodni kurs",
@@ -521,6 +528,7 @@
                 footer_text: "\u00A9 2027 DXA Kurs \u2022 ASTAS Novi Sad. Sva prava zadržana."
             },
             en: {
+		btn_copy: "Copy email",
                 btn_pdf: "\uD83D\uDCC4 Download Preliminary Program (PDF)",
                 ntp_short: "Science and Technology Park Novi Sad",
                 badge: "Save the Date \u2022 International Course",
@@ -570,6 +578,15 @@
                     el.innerHTML = translations[lang][key];
                 }
             });
+        }
+function copyEmail() {
+            navigator.clipboard.writeText("astas.ns@gmail.com");
+            const btn = document.getElementById("copy-btn");
+            const isEn = document.documentElement.lang === "en";
+            btn.textContent = isEn ? "Copied!" : "Kopirano!";
+            setTimeout(() => {
+                btn.textContent = isEn ? "Copy email" : "Kopiraj mejl";
+            }, 2000);
         }
     </script>
 
